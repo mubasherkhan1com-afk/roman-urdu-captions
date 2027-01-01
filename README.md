@@ -1,5 +1,7 @@
 # roman-urdu-captions
 
+![roman-urdu-captions — word-by-word karaoke captions for shorts](docs/social-preview.png)
+
 **Roman Urdu, Hindi aur English short videos ke liye word-by-word karaoke captions — ek command mein.**
 
 Word-by-word karaoke-style captions for short-form video creators
